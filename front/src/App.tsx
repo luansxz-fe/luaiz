@@ -49,8 +49,8 @@ export default function App() {
   return (
     <div style={{ maxWidth: '900px', margin: '0 auto', padding: '20px', fontFamily: 'Arial, sans-serif' }}>
       <header style={{ textAlign: 'center', marginBottom: '30px' }}>
-        <h1>🛡️ RPG Inventory Manager</h1>
-        <p>Gerencie os artefatos, armas e poções de sua guilda com persistência MySQL2</p>
+        <h1>RPG</h1>
+        <p>Gerencie o usuário, sua classe e seu nível.</p>
       </header>
 
       <div style={{ display: 'grid', gridTemplateColumns: '1fr', gap: '20px' }}>

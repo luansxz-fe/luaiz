@@ -49,23 +49,22 @@ export const InventoryForm: React.FC<InventoryFormProps> = ({ onSubmit, editingI
 
   return (
     <form onSubmit={handleFormSubmit} style={{ padding: '20px', border: '1px solid #ddd', borderRadius: '8px', background: '#f9f9f9' }}>
-      <h3>{editingItem ? '🔮 Editar Item Arcano' : '⚔️ Forjar Novo Item'}</h3>
+      <h3>{editingItem ? 'Editar Item' : 'Item'}</h3>
       
-      <FormField label="Nome do Item">
-        <Input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="Ex: Machado de Ragnar" />
+      <FormField label="Nome">
+        <Input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="Ex: vitorzinho" />
       </FormField>
-
-      <FormField label="Classe do Personagem">
+      <FormField label="Classe">
         <Select options={classes} value={characterClass} onChange={(e) => setCharacterClass(e.target.value)} />
       </FormField>
 
-      <FormField label="Nível Mínimo">
+      <FormField label="Nível">
         <Input type="number" min="1" max="100" value={level} onChange={(e) => setLevel(Number(e.target.value))} />
       </FormField>
 
       <div style={{ display: 'flex', gap: '8px', marginTop: '16px' }}>
         <Button type="submit" variant={editingItem ? 'warning' : 'primary'}>
-          {editingItem ? 'Atualizar' : 'Salvar no Inventário'}
+          {editingItem ? 'Atualizar' : 'Salvar'}
         </Button>
         {editingItem && (
           <Button type="button" variant="danger" onClick={onCancelEdit}>

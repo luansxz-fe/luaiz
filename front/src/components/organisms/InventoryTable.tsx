@@ -23,7 +23,7 @@ export const InventoryTable: React.FC<InventoryTableProps> = ({ items, onEdit, o
       <tbody>
         {items.length === 0 ? (
           <tr>
-            <td colSpan={5} style={{ padding: '12px', textAlign: 'center' }}>O seu baú está vazio. Adicione itens acima!</td>
+            <td colSpan={5} style={{ padding: '12px', textAlign: 'center' }}>O banco de dados está sem dados. Adicione itens acima!</td>
           </tr>
         ) : (
           items.map((item) => (
