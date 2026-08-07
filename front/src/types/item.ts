@@ -1,5 +1,5 @@
 export interface Item {
-  id?: number;
+  id?: string;
   name: string;
   character_class: string;
   level: number;

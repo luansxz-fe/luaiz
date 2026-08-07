@@ -29,17 +29,17 @@ export default function App() {
       } else {
         await api.post('/items', itemData);
       }
-      loadInventory(); 
+      await loadInventory();
     } catch (error) {
       console.error('Erro ao salvar item:', error);
     }
   };
 
-  const handleDeleteItem = async (id: number) => {
+  const handleDeleteItem = async (id: string) => {
     if (window.confirm('Deseja destruir permanentemente este item do seu inventário?')) {
       try {
         await api.delete(`/items/${id}`);
-        loadInventory(); 
+        await loadInventory();ry();
       } catch (error) {
         console.error('Erro ao deletar item:', error);
       }

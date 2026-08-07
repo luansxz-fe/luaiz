@@ -5,7 +5,7 @@ import { Button } from '../atoms/Button';
 interface InventoryTableProps {
   items: Item[];
   onEdit: (item: Item) => void;
-  onDelete: (id: number) => void;
+  onDelete: (id: string) => void;
 }
 
 export const InventoryTable: React.FC<InventoryTableProps> = ({ items, onEdit, onDelete }) => {
