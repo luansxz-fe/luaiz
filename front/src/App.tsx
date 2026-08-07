@@ -39,7 +39,7 @@ export default function App() {
     if (window.confirm('Deseja destruir permanentemente este item do seu inventário?')) {
       try {
         await api.delete(`/items/${id}`);
-        await loadInventory();ry();
+        await loadInventory();
       } catch (error) {
         console.error('Erro ao deletar item:', error);
       }

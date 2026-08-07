@@ -1,0 +1,4 @@
+{
+  "buildCommand": "npm install --prefix front && npm run build --prefix front",
+  "outputDirectory": "front/dist"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "luaiz-root",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix front install && npm --prefix front run build"
+  }
+}
